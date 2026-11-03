@@ -20,7 +20,10 @@
   "homepage": "https://github.com/htool/vhfinfo#readme",
   "signalk": {
     "appIcon": "./signalk-logo.png",
-    "displayName": "VHFinfo"
+    "displayName": "VHFinfo",
+    "recommends": [
+      "signalk-icom-m510e-plugin"
+    ]
   },
   "scripts": {
     "format": "prettier --write --no-semi --single-quote plugin/*",
